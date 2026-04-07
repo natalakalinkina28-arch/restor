@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: .5s;
+}
+
+@font-face {
+    font-family: Inria;
+    src: url(../fonts/InriaSerif-Regular.ttf);
+}
+
+@font-face {
+    font-family: inter;
+    src: url(../fonts/Inter-Regular.otf);
+}
+
+@font-face {
+    font-family: interLight;
+    src: url(../fonts/Inter-Light.otf);
+}
+
+body {
+    font-family: inter;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.font {
+    font-family: inria;
+}
+
+.float-right {
+    float: right;
+}
+
+.container {
+    width: 1300px;
+    margin: 0 auto;
+}
+
+.background {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../img/back.jpg');
+    min-height: 90vh;
+}
+
+header {
+    padding: 15px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .font {
+    font-size: 32px;
+    text-transform: uppercase;
+    color: #FFDDB9;
+}
+
+header nav {
+    display: flex;
+    gap: 20px;
+}
+
+header nav a {
+    color: #FFDDB9;
+}
+
+.main .container {
+    padding: 140px 0;
+}
+
+.main .font {
+    color: #FFECD9;
+    font-size: 52px;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+
+.main .big {
+    font-size: 92px;
+    text-transform: uppercase;
+}
+
+.main a {
+    padding: 20px 40px;
+    background-color: #E2BC88;
+    color: black;
+    border-radius: 50px;
+}
+
+.main a:hover {
+    background-color: #ffffff;
+    color: black;
+}
+
+.first {
+    margin-top: 100px;
+}
+
+.first .title {
+    font-size: 80px;
+}
+
+.card:hover {
+    transform: scale(1.01);
+}
+
+.first .cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.first .card {
+    color: #342A1A;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 300px;
+}
+
+.second {
+    margin-top: 100px;
+}
+
+.second .row {
+    display: flex;
+    gap: 10px;
+    align-items: end;
+}
+
+.second .row .title {
+    color: #342A1A;
+    font-size: 68px;
+    line-height: 100%;
+}
+
+.second .row .small {
+    font-size: 18px;
+    font-family: interLight;
+    color: #342A1A;
+}
+
+.second .cards {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: space-between;
+}
+
+.second .cards .card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.third {
+    margin-top: 100px;
+}
+
+.third .title {
+    font-size: 68px;
+    color: #342A1A;
+}
+
+.third .center {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.fourth {
+    margin-top: 100px;
+}
+
+.fourth .title {
+    padding-bottom: 50px;
+    color: #342A1A;
+    font-size: 68px;
+}
+
+.five {
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+
+.five .title {
+    color: #080808;
+    font-size: 68px;
+}
+
+.five .container .content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.five .container p {
+    text-transform: uppercase;
+}
+
+.five .content p {
+    font-size: 22px;
+    font-family: interLight;
+}
+
+.five .bolder {
+    font-family: inter;
+    font-weight: bold;
+}
